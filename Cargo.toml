@@ -1,0 +1,11 @@
+[package]
+name = "rust_code_way"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+
+[[bin]]
+name = "lesson02"
+path = "src/bin/lesson02/*"
